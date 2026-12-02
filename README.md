@@ -35,8 +35,8 @@ echo $COLORTERM   # deve mostrar "truecolor" ou "24bit"
 ## 🚀 Instalação rápida
 
 ```bash
-git clone https://github.com/SEU-USUARIO/bash-tema-tutorial.git
-cd bash-tema-tutorial
+git clone https://github.com/dionatansimioni/oh-my-bash-custom-diolinux.git
+cd oh-mu-bash-custom-diolinux
 ./install.sh
 source ~/.bashrc
 ```
